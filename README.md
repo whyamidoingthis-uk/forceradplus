@@ -1,3 +1,6 @@
+### NOTICE: Development of this mod is on INDEFINITE HIATUS as I no longer have a computer ###
+I had more features planned for this mod but due to circumstances I can no longer work on it. The last update contains code that *should* work, but is untested since I no longer have the means to do so. If you experience issues that were not present in the previous version, I recommend staying on that version as I will not be able to fix them. Because of this i have also decided to make this mod open source, and I give anyone full permission to edit and reupload this mod with fixes or new features, under the one condition that ZERO GENERATIVE AI IS USED.
+
 # Forcerad Plus
 Forcerad Plus is a mod that makes functionality equivalent to forceradiance accessible through plugin configurator. It also contains other options such as forcesand and multiplying game speed.
 
@@ -48,6 +51,8 @@ For example, if you set this option to speed radiance, then the health and damag
 ---
 
 This mod is compatible with [Angry Level Loader](https://old.thunderstore.io/c/ultrakill/p/EternalsTeam/AngryLevelLoader/), and has been tested in a majority of levels. It is also mostly compatible with [Spawner Arm Extras](https://old.thunderstore.io/c/ultrakill/p/BillyMod/SpawnerArmExtras/)/[Billion Nemesis](https://old.thunderstore.io/c/ultrakill/p/BillyMod/BillionNemesis/), but it might be a bit janky with the custom enemies. Likely to be compatible with other mods as long as they don't modify radiance functionality. [Fentokill](https://old.thunderstore.io/c/ultrakill/p/EnragedOne/FentoKill/) is a bit off but still playable if for some reason you want to do that.
-My implementation of game speed multiplier is rather janky, and involves enabling major assists without actually enabling it, so if any major assist settings are in effect when they shouldnt be, or if it says major assists on the end card when it shouldnt, please let me know so I can fix it.
-
 Shoutout to banana for giving me the source code of [bananas difficulty](https://old.thunderstore.io/c/ultrakill/p/bananastudio/BananasDifficulty/) because it was very helpful to learn from while making this mod.
+
+---
+
+The next feature I was working on before losing my computer was an enemy multiplier setting. All of the work in progress code is still present, and you can try the mode by manually editing the config file for this mod, however it is VERY buggy and prone to numerous issues and crashes, so be warned.
