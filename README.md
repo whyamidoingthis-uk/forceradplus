@@ -1,4 +1,5 @@
- Plus is a mod that makes functionality equivalent to forceradiance accessible through plugin configurator. It also contains other options such as forcesand and multiplying game speed.
+# Forcerad Plus
+Forcerad Plus is a mod that makes functionality equivalent to forceradiance accessible through plugin configurator. It also contains other options such as forcesand and multiplying game speed.
 
 By default, this mod is **ENABLED** and will add radiance when installed.
 
